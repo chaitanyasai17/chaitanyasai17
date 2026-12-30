@@ -80,7 +80,7 @@ function streak(p,data){
  const w=960,h=250;let b=card(w,h,p)+head(p,'contributions','git activity --year');
  b+=t(24,55,preview?'SAMPLE DATA • PREVIEW ONLY':'Rolling 12 months • GitHub contribution calendar',12,p.muted);
  const weeks=data.weeks||[];let lastMonth='';
- weeks.forEach((week,i)=>{let m=week.find(d=>d.date)?.date?.slice(0,7);if(m&&m!==lastMonth){lastMonth=m;if(i<51)b+=t(25+i*16,78,new Date(m+'-01T12:00:00Z').toLocaleString('en',{month:'short',timeZone:'UTC'}),10,p.muted);}
+ weeks.forEach((week,i)=>{let m=week.find(d=>d.date)?.date?.slice(0,7);if(m&&m!==lastMonth){lastMonth=m;if(i<51&&!(i===0&&weeks[1]?.[0]?.date?.slice(0,7)!==m))b+=t(25+i*16,78,new Date(m+'-01T12:00:00Z').toLocaleString('en',{month:'short',timeZone:'UTC'}),10,p.muted);}
  week.forEach(d=>{const x=25+i*16,y=87+d.weekday*16;b+=r(x,y,13,13,p.levels[d.level??0],2,d.level?pulse(i%19):'');});});
  if(!weeks.length){for(let i=0;i<53;i++)for(let j=0;j<7;j++)b+=r(25+i*16,87+j*16,13,13,p.empty,2);}
  const metrics=[['Total contributions',data.total],['Current streak',data.current],['Longest streak',data.longest]];
