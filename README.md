@@ -3,7 +3,12 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cyber-red-hero-dark.svg"/><img src="./assets/cyber-red-hero-light.svg" width="100%" alt="MUDE CHAITANYA SAI — Software Engineer | Full Stack Developer | Python | Generative AI"/></picture>
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"/><img src="./profile/cards/about-light.svg" width="100%" alt="About: final-year Computer Science and Engineering (Cyber Security) student at Prathyusha Engineering College, Class of 2027. Full-stack development, Python, Generative AI."/></picture>
+### About Me
+
+I'm a final-year Computer Science and Engineering (Cyber Security) student at Prathyusha Engineering College, graduating in 2027. My interests are software engineering, full-stack development, Python and Generative AI.
+
+I enjoy building practical applications that combine modern web interfaces, backend APIs and AI. My projects include StudySphere AI, Aura Support, Autonomous SOC Analyst and Honeypot Nexus. I'm continuing to develop my engineering skills and looking for internship and entry-level software engineering opportunities.
+
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"/><img src="./profile/cards/stack-light.svg" width="100%" alt="Tech stack: Python, React, TypeScript, FastAPI, Flask, JavaScript, Tailwind CSS, REST APIs, PostgreSQL, MongoDB, SQLite, Docker, Linux, Git, GitHub and Generative AI."/></picture>
 
