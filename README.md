@@ -1,31 +1,35 @@
+<!-- Cyber Red profile cards — generated locally by profile/render.mjs and refreshed daily by GitHub Actions. -->
 <div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cyber-red-hero-dark.svg"/><img src="./assets/cyber-red-hero-light.svg" width="100%" alt="MUDE CHAITANYA SAI — Software Engineer | Full Stack Developer | Python | Generative AI"/></picture>
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-about-dark.svg"/><img src="./assets/terminal-about-light.svg" width="100%" alt="Final-year CSE Cyber Security student, Prathyusha Engineering College, 2027. Python, React, FastAPI, Flask and Generative AI."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"/><img src="./profile/cards/about-light.svg" width="100%" alt="About: final-year Computer Science and Engineering (Cyber Security) student at Prathyusha Engineering College, Class of 2027. Full-stack development, Python, Generative AI."/></picture>
 
-<sub>■ stats / languages</sub>
-
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chaitanyasai17&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=ff4352&amp;text_color=999999&amp;icon_color=ff4352" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaitanyasai17&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=ff4352&amp;text_color=999999" alt="Repository languages"/>
-</div>
-
-<sub>■ streak / contribution activity</sub>
-
-<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chaitanyasai17&amp;bg_color=00000000&amp;color=999999&amp;line=ff4352&amp;point=ff4352&amp;hide_border=true" alt="GitHub contribution activity graph"/></div>
-
-<sub>■ projects / gh repo list --pinned</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"/><img src="./profile/cards/stack-light.svg" width="100%" alt="Tech stack: Python, React, TypeScript, FastAPI, Flask, JavaScript, Tailwind CSS, REST APIs, PostgreSQL, MongoDB, SQLite, Docker, Linux, Git, GitHub and Generative AI."/></picture>
 
 <div align="center">
-<a href="https://github.com/chaitanyasai17/studysphere-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-project-0-dark.svg"/><img src="./assets/terminal-project-0-light.svg" width="49%" alt="StudySphere AI"/></picture></a>
-<a href="https://github.com/chaitanyasai17/autonomous-soc-analyst"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-project-1-dark.svg"/><img src="./assets/terminal-project-1-light.svg" width="49%" alt="Autonomous SOC Analyst"/></picture></a><br/>
-<a href="https://github.com/chaitanyasai17/honeypot-nexus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-project-2-dark.svg"/><img src="./assets/terminal-project-2-light.svg" width="49%" alt="Honeypot Nexus"/></picture></a>
-<a href="https://github.com/chaitanyasai17/aura-support-AI-Powered-Customer-Support-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-project-3-dark.svg"/><img src="./assets/terminal-project-3-light.svg" width="49%" alt="Aura Support"/></picture></a><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"/><img src="./profile/cards/stats-light.svg" width="49%" alt="Real GitHub metrics: commits, pull requests, issues, stars and repositories"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"/><img src="./profile/cards/languages-light.svg" width="49%" alt="Repository language breakdown: a 100-square chart representing public non-fork repository code by bytes"/></picture>
 </div>
 
-[StudySphere AI demo](https://studysphere-ai-phi.vercel.app/) · [Autonomous SOC Analyst demo](https://autonomous-soc-analyst.vercel.app/) · [Honeypot Nexus demo](https://honeypot-nexus.onrender.com/) · [Aura Support demo](https://aura-support-ai-powered-customer-support.onrender.com/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"/><img src="./profile/cards/streak-light.svg" width="100%" alt="GitHub contribution calendar, total contributions, current streak and longest streak."/></picture>
 
-<p align="center"><a href="https://github.com/chaitanyasai17">GitHub</a> · <a href="https://in.linkedin.com/in/chaitanya-sai-mude-255587342">LinkedIn</a></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"/><img src="./profile/cards/projects-light.svg" width="100%" alt="Featured projects"/></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-footer-dark.svg"/><img src="./assets/terminal-footer-light.svg" width="100%" alt="git push origin main — Everything up-to-date"/></picture>
+<div align="center">
+<a href="https://github.com/chaitanyasai17/studysphere-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-0-dark.svg"/><img src="./profile/cards/project-0-light.svg" width="49%" alt="StudySphere AI — AI-powered learning and career development"/></picture></a>
+<a href="https://github.com/chaitanyasai17/autonomous-soc-analyst"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"/><img src="./profile/cards/project-1-light.svg" width="49%" alt="Autonomous SOC Analyst — threat detection and incident management"/></picture></a><br/>
+<a href="https://github.com/chaitanyasai17/honeypot-nexus"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"/><img src="./profile/cards/project-2-light.svg" width="49%" alt="Honeypot Nexus — deception-driven security monitoring"/></picture></a>
+<a href="https://github.com/chaitanyasai17/aura-support-AI-Powered-Customer-Support-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"/><img src="./profile/cards/project-3-light.svg" width="49%" alt="Aura Support — AI customer support and ticket management"/></picture></a><br/>
+</div>
+
+<div align="center">
+<sub><a href="https://studysphere-ai-phi.vercel.app/">StudySphere demo</a> · <a href="https://autonomous-soc-analyst.vercel.app/">SOC Analyst demo</a> · <a href="https://honeypot-nexus.onrender.com/">Honeypot demo</a> · <a href="https://aura-support-ai-powered-customer-support.onrender.com/">Aura Support demo</a></sub>
+</div>
+
+<div align="center">
+<a href="https://github.com/chaitanyasai17"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/github-dark.svg"/><img src="./profile/cards/github-light.svg" width="23%" alt="GitHub profile"/></picture></a>
+<a href="https://in.linkedin.com/in/chaitanya-sai-mude-255587342"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/linkedin-dark.svg"/><img src="./profile/cards/linkedin-light.svg" width="23%" alt="LinkedIn profile"/></picture></a>
+</div>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"/><img src="./profile/cards/footer-light.svg" width="100%" alt="git push origin main — Everything up-to-date."/></picture>
