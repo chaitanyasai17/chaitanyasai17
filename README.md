@@ -90,6 +90,18 @@ AI-assisted customer support application with intelligent chat, FAQs, ticket man
 
 <p align="center"><a href="https://github.com/chaitanyasai17#contribution-graph">View my contribution activity</a></p>
 
+<details>
+<summary><strong>Animated contribution snake</strong></summary>
+<br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chaitanyasai17/chaitanyasai17/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/chaitanyasai17/chaitanyasai17/output/snake.svg" alt="Animated contribution snake — available after the first successful workflow run" width="100%" />
+  </picture>
+</p>
+<p align="center"><sub>Refreshed daily by <a href="https://github.com/chaitanyasai17/chaitanyasai17/actions/workflows/contribution-snake.yml">GitHub Actions</a>.</sub></p>
+</details>
+
 ---
 
 <p align="center">
