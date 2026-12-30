@@ -1,14 +1,9 @@
 <!-- Cyber Red profile cards — generated locally by profile/render.mjs and refreshed daily by GitHub Actions. -->
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cyber-red-hero-dark.svg"/><img src="./assets/cyber-red-hero-light.svg" width="100%" alt="MUDE CHAITANYA SAI — Software Engineer | Full Stack Developer | Python | Generative AI"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cyber-red-hero-dark.svg?v=3"/><img src="./assets/cyber-red-hero-light.svg?v=3" width="100%" alt="MUDE CHAITANYA SAI — Software Engineer | Full Stack Developer | Python | Generative AI"/></picture>
 </div>
 
-### About Me
-
-I'm a final-year Computer Science and Engineering (Cyber Security) student at Prathyusha Engineering College, graduating in 2027. My interests are software engineering, full-stack development, Python and Generative AI.
-
-I enjoy building practical applications that combine modern web interfaces, backend APIs and AI. My projects include StudySphere AI, Aura Support, Autonomous SOC Analyst and Honeypot Nexus. I'm continuing to develop my engineering skills and looking for internship and entry-level software engineering opportunities.
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg?v=3"/><img src="./profile/cards/about-light.svg?v=3" width="100%" alt="Final-year CSE Cyber Security student, 2027. Software engineering, full-stack development, Python, Generative AI. Seeking internships and entry-level software engineering roles."/></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"/><img src="./profile/cards/stack-light.svg" width="100%" alt="Tech stack: Python, React, TypeScript, FastAPI, Flask, JavaScript, Tailwind CSS, REST APIs, PostgreSQL, MongoDB, SQLite, Docker, Linux, Git, GitHub and Generative AI."/></picture>
 
