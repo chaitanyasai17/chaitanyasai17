@@ -9,12 +9,12 @@ const preview=process.argv.includes('--preview');
 const out=path.join(root, preview?'preview':'cards');
 fs.mkdirSync(out,{recursive:true});
 const themes={
- dark:{bg:'#140d10',border:'#392026',ink:'#fff1ee',muted:'#c3a5a6',red:'#ff4659',light:'#ff8f9a',empty:'#29191e',tile:'#21141a',levels:['#29191e','#69232c','#a92e3d','#e43e51','#ff7b87']},
- light:{bg:'#fff7f4',border:'#e9c5c5',ink:'#261013',muted:'#754e54',red:'#b91e35',light:'#a81a2b',empty:'#f1e0df',tile:'#f7e9e6',levels:['#f1e0df','#f2a8ad','#df6a76','#c43145','#9e152a']}
+ dark:{bg:'#16090b',border:'#44191d',ink:'#fff2ee',muted:'#bd9c9c',red:'#d51a27',light:'#e33a40',empty:'#291114',tile:'#220e12',levels:['#291114','#631016','#99151d','#bd1924','#e12b32']},
+ light:{bg:'#fff7f4',border:'#e9c5c5',ink:'#261013',muted:'#754e54',red:'#a81120',light:'#94111c',empty:'#f1e0df',tile:'#f7e9e6',levels:['#f1e0df','#e79c98','#cf5151','#b82127','#8a101b']}
 };
 const stack=[
- ['python','Python','#3776AB'],['react','React','#61DAFB'],['typescript','TypeScript','#3178C6'],['fastapi','FastAPI','#009688'],['flask','Flask','#999999'],['javascript','JavaScript','#F7DF1E'],['tailwindcss','Tailwind CSS','#06B6D4'],['api','REST APIs','#ff5365'],
- ['postgresql','PostgreSQL','#4169E1'],['mongodb','MongoDB','#47A248'],['sqlite','SQLite','#38a5d4'],['docker','Docker','#2496ED'],['linux','Linux','#E5B52F'],['git','Git','#F05032'],['github','GitHub','#a6a9ad'],['ai','Generative AI','#ff5365']
+ ['python','Python','#3776AB'],['react','React','#61DAFB'],['typescript','TypeScript','#3178C6'],['fastapi','FastAPI','#009688'],['flask','Flask','#999999'],['javascript','JavaScript','#F7DF1E'],['tailwindcss','Tailwind CSS','#06B6D4'],['api','REST APIs','#d51a27'],
+ ['postgresql','PostgreSQL','#4169E1'],['mongodb','MongoDB','#47A248'],['sqlite','SQLite','#38a5d4'],['docker','Docker','#2496ED'],['linux','Linux','#E5B52F'],['git','Git','#F05032'],['github','GitHub','#a6a9ad'],['ai','Generative AI','#d51a27']
 ];
 const projects=[
  {n:'StudySphere AI',d:['AI-powered learning, coding practice','and career development.'],tags:['React','TypeScript','Flask'],kind:'01',desc:'AI LEARNING'},
@@ -67,7 +67,7 @@ function stats(p,data){
 function language(p,data,mode){
  const w=470,h=283;let b=card(w,h,p)+head(p,'languages','repository code',22,31)+t(22,52,preview?'SAMPLE DATA • PREVIEW ONLY':'Public non-fork repositories • by bytes',11,p.muted);
  const pairs=Object.entries(data.languages||{}).sort((a,b)=>b[1]-a[1]);let top=pairs.slice(0,5);if(pairs.length>5)top.push(['Other',pairs.slice(5).reduce((a,v)=>a+v[1],0)]);
- let sum=top.reduce((a,v)=>a+v[1],0);const colors=mode==='dark'?['#ff5364','#ee9ba9','#bd6078','#e4a46f','#a690ca','#79505a']:['#b72039','#dd768a','#804d67','#b46b38','#74559a','#ad8a90'];
+ let sum=top.reduce((a,v)=>a+v[1],0);const colors=mode==='dark'?['#d51a27','#bf303c','#8f3547','#be784f','#9a7ec0','#6e3439']:['#b72039','#dd768a','#804d67','#b46b38','#74559a','#ad8a90'];
  let sizes=sum?top.map(([name,n],i)=>({name,pct:n/sum*100,q:Math.floor(n/sum*100),c:colors[i]})):[];
  let rem=100-sizes.reduce((a,z)=>a+z.q,0);for(let z of [...sizes].sort((a,b)=>(b.pct-b.q)-(a.pct-a.q)).slice(0,rem))z.q++;
  let cells=sizes.flatMap(z=>Array(z.q).fill(z.c));for(let i=0;i<100;i++)b+=r(23+i%10*16,69+Math.floor(i/10)*16,13,13,cells[i]||p.empty,2,cells[i]?pulse(i%15):'');
