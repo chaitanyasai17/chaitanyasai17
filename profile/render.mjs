@@ -37,9 +37,9 @@ function logo(key,x,y,col,s=35){
 }
 function about(p){
  let b=card(960,208,p)+head(p,'about','git log --graph');
- const rows=[['HEAD','Building AI-powered full-stack applications'],['FOCUS','Secure Python backends and REST APIs'],['STACK','React, FastAPI, Flask and Generative AI'],['DEGREE','CSE (Cyber Security) • Class of 2027'],['OPEN','Seeking internships and software engineering roles']];
+ const rows=[["EDUCATION","Final-year CSE (Cyber Security) student · Class of 2027"],["FOCUS","Software engineering, full-stack development and Generative AI"],["BUILD","Practical AI applications, Python backends and REST APIs"],["INTERESTS","Intelligent automation, secure systems and modern web apps"],["GOAL","Seeking internships and entry-level software engineering roles"]];
  b+=line(29,59,29,180,p.red,'stroke-width="2" opacity=".7"');
- rows.forEach(([tag,desc],i)=>{const y=65+i*29;b+=r(24,y-11,10,10,p.red,2,pulse(i))+t(48,y,tag,12,p.light,'font-weight="700"')+t(148,y,desc,16,p.ink);});
+ rows.forEach(([tag,desc],i)=>{const y=65+i*29;b+=r(24,y-11,10,10,p.red,2,pulse(i))+t(48,y,tag,12,p.red,'font-weight="700"')+t(160,y,desc,15,p.ink);});
  return svg(960,208,p,b);
 }
 function technology(p,mode){
